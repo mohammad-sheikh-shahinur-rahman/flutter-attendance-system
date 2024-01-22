@@ -1,3 +1,4 @@
+import 'package:attendance/view/login&registration/registration.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get/get_connect/http/src/utils/utils.dart';
@@ -111,7 +112,9 @@ class login extends StatelessWidget {
                     ),
                   ),
                   InkWell(
-                    onTap: () {},
+                    onTap: () {
+                      Get.to(registration());
+                    },
                     child: Text(
                       "Sign Up",
                       style: TextStyle(

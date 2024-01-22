@@ -1,3 +1,4 @@
+import 'package:attendance/view/login&registration/login.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -21,6 +22,7 @@ class registration extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Spacer(),
             TextFormField(
               decoration: InputDecoration(
                   border: OutlineInputBorder(
@@ -98,7 +100,60 @@ class registration extends StatelessWidget {
                 fixedSize: Size(MediaQuery.of(context).size.width, 60)
               ),
               child: Text("Registration", 
-              style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white,),))
+              style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white, fontSize: 20),
+              ),
+              ),
+              SizedBox(
+                height: 10,
+              ),
+              Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Text(
+                  "Have an account?",
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 15,
+                    color: Colors.grey,
+                  ),
+                ),
+                InkWell(
+                  onTap: () {
+                    Get.to(login());
+                  },
+                  child: Text(
+                    "Login",
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                      fontSize: 20,
+                      color: Colors.deepPurple,
+                    ),
+                  ),
+                )
+              ],
+            ),
+            SizedBox(
+              height: 10,
+            ),
+            Spacer(),
+            ElevatedButton(
+              onPressed: () {},
+              style: ElevatedButton.styleFrom(
+                fixedSize: Size(MediaQuery.of(context).size.width, 60),
+                backgroundColor: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(15),
+                ),
+              ),
+              child: Text(
+                "Sign in with Google",
+                style: TextStyle(
+                  color: Colors.black,
+                  fontSize: 20,
+                ),
+              ),
+            ),
+            Spacer(),
             
             ],
         ),

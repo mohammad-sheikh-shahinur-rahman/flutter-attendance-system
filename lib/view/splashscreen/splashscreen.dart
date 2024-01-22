@@ -1,6 +1,5 @@
 import 'package:attendance/view/login&registration/login.dart';
 import 'package:attendance/view/login&registration/registration.dart';
-import 'package:attendance/view/oneboarding/oneboarding.dart';
 import 'package:flutter/material.dart';
 
 class splashscreen extends StatefulWidget {
@@ -24,7 +23,7 @@ class _splashscreenState extends State<splashscreen> {
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(
-        builder: (context) => login(),
+        builder: (context) => registration(),
       ),
     );
   }
