@@ -8,6 +8,7 @@ class dashboard extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Dashboard"),
+        centerTitle: true,
       ),
       body: Container(),
     );

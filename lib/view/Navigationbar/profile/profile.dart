@@ -8,6 +8,7 @@ class profile extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Profile"),
+        centerTitle: true,
       ),
     );
   }

@@ -1,5 +1,6 @@
 import 'package:attendance/view/Navigationbar/dashboard/dashboard.dart';
 import 'package:attendance/view/Navigationbar/profile/profile.dart';
+import 'package:attendance/view/Navigationbar/report/report.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -8,16 +9,17 @@ class navigationbar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
-      length: 2,
+      length: 3,
       child: Scaffold(
         body: TabBarView(
           children: [
             dashboard(),
+            report(),
             profile(),
           ],
         ),
         bottomNavigationBar: Container(
-          height: 60,
+          height: 80,
           width: MediaQuery.of(context).size.width,
           child: TabBar(
             indicatorWeight: .1,

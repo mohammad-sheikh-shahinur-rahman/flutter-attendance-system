@@ -176,6 +176,7 @@ class login extends StatelessWidget {
                 ),
               ),
             ),
+            Spacer()
           ],
         ),
       ),
