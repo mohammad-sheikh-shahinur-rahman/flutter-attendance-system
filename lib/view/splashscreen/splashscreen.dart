@@ -1,5 +1,4 @@
-import 'package:attendance/view/login&registration/login.dart';
-import 'package:attendance/view/login&registration/registration.dart';
+import 'package:attendance/view/oneboarding/oneboarding.dart';
 import 'package:flutter/material.dart';
 
 class splashscreen extends StatefulWidget {
@@ -23,7 +22,7 @@ class _splashscreenState extends State<splashscreen> {
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(
-        builder: (context) => registration(),
+        builder: (context) => oneboarding(),
       ),
     );
   }
@@ -31,13 +30,11 @@ class _splashscreenState extends State<splashscreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.deepPurple,
-      body: Container(
-        child: Center(
-          child: const Text(
-            'Bazar',
-            style: TextStyle(
-                fontSize: 24, fontWeight: FontWeight.bold, color: Colors.white),
-          ),
+      body: Center(
+        child: const Text(
+          'Bazar',
+          style: TextStyle(
+              fontSize: 24, fontWeight: FontWeight.bold, color: Colors.white),
         ),
       ),
     );

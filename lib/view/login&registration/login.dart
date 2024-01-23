@@ -1,7 +1,6 @@
 import 'package:attendance/view/login&registration/registration.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_connect/http/src/utils/utils.dart';
 
 class login extends StatelessWidget {
   const login({super.key});
@@ -10,15 +9,15 @@ class login extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Login", 
-        style: TextStyle(
-          fontWeight: FontWeight.bold,
+        title: Text(
+          "Login",
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
           ),
-          ),
+        ),
         centerTitle: true,
       ),
       body: Container(
-        
         alignment: Alignment.topLeft,
         padding: EdgeInsets.all(20),
         child: Column(
@@ -69,7 +68,7 @@ class login extends StatelessWidget {
               height: 15,
             ),
             InkWell(
-              onTap: (){},
+              onTap: () {},
               child: Text(
                 "Forgot Password?",
                 style: TextStyle(
@@ -82,23 +81,26 @@ class login extends StatelessWidget {
               height: 20,
             ),
             ElevatedButton(
-              onPressed: (){},
+              onPressed: () {},
               style: ElevatedButton.styleFrom(
                   fixedSize: Size(MediaQuery.of(context).size.width, 60),
                   backgroundColor: Colors.deepPurple,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(20),
                   ),
-                  padding: EdgeInsets.all(16)), 
-              child: Text("Login", style: TextStyle(
-                color: Colors.white, 
-                fontWeight: FontWeight.bold,
-                ),
+                  padding: EdgeInsets.all(16)),
+              child: Text(
+                "Login",
+                style: TextStyle(
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
                 ),
               ),
-              SizedBox(
-                height: 20,
-              ),Padding(
+            ),
+            SizedBox(
+              height: 20,
+            ),
+            Padding(
               padding: EdgeInsets.all(10),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,

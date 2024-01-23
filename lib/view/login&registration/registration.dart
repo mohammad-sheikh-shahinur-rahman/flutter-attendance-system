@@ -9,11 +9,12 @@ class registration extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Registration", 
-        style: TextStyle(
-          fontWeight: FontWeight.bold,
+        title: Text(
+          "Registration",
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
           ),
-          ),
+        ),
         centerTitle: true,
       ),
       body: Container(
@@ -89,24 +90,26 @@ class registration extends StatelessWidget {
             SizedBox(
               height: 20,
             ),
-
             SizedBox(
               height: 20,
             ),
             ElevatedButton(
-              onPressed: (){}, 
+              onPressed: () {},
               style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.deepPurple,
-                fixedSize: Size(MediaQuery.of(context).size.width, 60)
+                  backgroundColor: Colors.deepPurple,
+                  fixedSize: Size(MediaQuery.of(context).size.width, 60)),
+              child: Text(
+                "Registration",
+                style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    color: Colors.white,
+                    fontSize: 20),
               ),
-              child: Text("Registration", 
-              style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white, fontSize: 20),
-              ),
-              ),
-              SizedBox(
-                height: 10,
-              ),
-              Row(
+            ),
+            SizedBox(
+              height: 10,
+            ),
+            Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text(
@@ -154,8 +157,7 @@ class registration extends StatelessWidget {
               ),
             ),
             Spacer(),
-            
-            ],
+          ],
         ),
       ),
     );

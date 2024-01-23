@@ -1,9 +1,9 @@
+import 'package:attendance/view/login&registration/login.dart';
+import 'package:attendance/view/login&registration/registration.dart';
 import 'package:flutter/material.dart';
 
 import 'package:get/get.dart';
 import 'package:onboarding/onboarding.dart';
-
- 
 
 class oneboarding extends StatefulWidget {
   const oneboarding({Key? key}) : super(key: key);
@@ -13,8 +13,8 @@ class oneboarding extends StatefulWidget {
 }
 
 class _oneboardingState extends State<oneboarding> {
-  late Material materialButton;
   late int index;
+  late Material materialButton;
   final onboardingPagesList = [
     PageModel(
       widget: DecoratedBox(
@@ -33,9 +33,10 @@ class _oneboardingState extends State<oneboarding> {
               Padding(
                 padding: const EdgeInsets.all(40),
                 child: Image(
-                  width: Get.width,
-                  height: Get.height* 0.5,
-                  image: NetworkImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                    width: Get.width,
+                    height: Get.height * 0.5,
+                    image: NetworkImage(
+                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
               ),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 45.0),
@@ -45,7 +46,6 @@ class _oneboardingState extends State<oneboarding> {
                     'New reading books will be easier',
                     style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
                     textAlign: TextAlign.center,
-                    
                   ),
                 ),
               ),
@@ -60,17 +60,44 @@ class _oneboardingState extends State<oneboarding> {
                   ),
                 ),
               ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.deepPurple), child: Text("Continue", style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),)),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      Get.off(registration());
+                    },
+                    style: ElevatedButton.styleFrom(
+                        fixedSize: Size(Get.width, 30),
+                        backgroundColor: Colors.deepPurple),
+                    child: Text(
+                      "Continue",
+                      style: TextStyle(
+                          fontWeight: FontWeight.bold, color: Colors.white),
+                    ),
+                  ),
+                ),
               ),
-              ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.white), child: Text("Sign in", style: TextStyle(fontWeight: FontWeight.bold,),)),
-              ),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      Get.off(login());
+                    },
+                    style: ElevatedButton.styleFrom(
+                        fixedSize: Size(Get.width, 30),
+                        backgroundColor: Colors.white),
+                    child: Text(
+                      "Sign in",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ),
               )
             ],
           ),
@@ -94,9 +121,10 @@ class _oneboardingState extends State<oneboarding> {
               Padding(
                 padding: const EdgeInsets.all(40),
                 child: Image(
-                  width: Get.width,
-                  height: Get.height* 0.5,
-                  image: NetworkImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                    width: Get.width,
+                    height: Get.height * 0.5,
+                    image: NetworkImage(
+                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
               ),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 45.0),
@@ -106,7 +134,6 @@ class _oneboardingState extends State<oneboarding> {
                     'New reading books will be easier',
                     style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
                     textAlign: TextAlign.center,
-                    
                   ),
                 ),
               ),
@@ -121,17 +148,46 @@ class _oneboardingState extends State<oneboarding> {
                   ),
                 ),
               ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.deepPurple), child: Text("Continue", style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),)),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      Get.off(registration());
+                    },
+                    style: ElevatedButton.styleFrom(
+                        fixedSize: Size(Get.width, 30),
+                        backgroundColor: Colors.deepPurple),
+                    child: Text(
+                      "Continue",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        color: Colors.white,
+                      ),
+                    ),
+                  ),
+                ),
               ),
-              ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.white), child: Text("Sign in", style: TextStyle(fontWeight: FontWeight.bold,),)),
-              ),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      Get.off(login());
+                    },
+                    style: ElevatedButton.styleFrom(
+                        fixedSize: Size(Get.width, 30),
+                        backgroundColor: Colors.white),
+                    child: Text(
+                      "Sign in",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ),
               )
             ],
           ),
@@ -155,9 +211,10 @@ class _oneboardingState extends State<oneboarding> {
               Padding(
                 padding: const EdgeInsets.all(40),
                 child: Image(
-                  width: Get.width,
-                  height: Get.height* 0.5,
-                  image: NetworkImage("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                    width: Get.width,
+                    height: Get.height * 0.5,
+                    image: NetworkImage(
+                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
               ),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 45.0),
@@ -167,7 +224,6 @@ class _oneboardingState extends State<oneboarding> {
                     'New reading books will be easier',
                     style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
                     textAlign: TextAlign.center,
-                    
                   ),
                 ),
               ),
@@ -182,25 +238,44 @@ class _oneboardingState extends State<oneboarding> {
                   ),
                 ),
               ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.deepPurple), child: Text("Continue", style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),)),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                          fixedSize: Size(Get.width, 30),
+                          backgroundColor: Colors.deepPurple),
+                      child: Text(
+                        "Continue",
+                        style: TextStyle(
+                            fontWeight: FontWeight.bold, color: Colors.white),
+                      )),
+                ),
               ),
-              ),
-              Padding(padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
-              child: Align(
-                alignment: Alignment.center,
-                child: ElevatedButton(onPressed: (){},style: ElevatedButton.styleFrom(fixedSize: Size(Get.width, 30), backgroundColor: Colors.white), child: Text("Sign in", style: TextStyle(fontWeight: FontWeight.bold,),)),
-              ),
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 45.0, vertical: 10.0),
+                child: Align(
+                  alignment: Alignment.center,
+                  child: ElevatedButton(
+                      onPressed: () {},
+                      style: ElevatedButton.styleFrom(
+                          fixedSize: Size(Get.width, 30),
+                          backgroundColor: Colors.white),
+                      child: Text(
+                        "Sign in",
+                        style: TextStyle(
+                          fontWeight: FontWeight.bold,
+                        ),
+                      )),
+                ),
               )
             ],
           ),
         ),
       ),
     ),
-    
-     
   ];
 
   @override
@@ -239,9 +314,7 @@ class _oneboardingState extends State<oneboarding> {
       color: defaultProceedButtonColor,
       child: InkWell(
         borderRadius: defaultProceedButtonBorderRadius,
-        onTap: () {
-          
-        },
+        onTap: () {},
         child: const Padding(
           padding: defaultProceedButtonPadding,
           child: Text(
