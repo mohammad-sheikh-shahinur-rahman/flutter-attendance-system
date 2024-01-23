@@ -1,5 +1,6 @@
 import 'package:attendance/view/login&registration/forgotpassword.dart';
 import 'package:attendance/view/login&registration/registration.dart';
+import 'package:attendance/view/Navigationbar/navigationbar.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -84,7 +85,9 @@ class login extends StatelessWidget {
               height: 20,
             ),
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Get.offAll(navigationbar());
+              },
               style: ElevatedButton.styleFrom(
                   fixedSize: Size(MediaQuery.of(context).size.width, 60),
                   backgroundColor: Colors.deepPurple,

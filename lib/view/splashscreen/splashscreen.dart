@@ -32,7 +32,7 @@ class _splashscreenState extends State<splashscreen> {
       backgroundColor: Colors.deepPurple,
       body: Center(
         child: const Text(
-          'Bazar',
+          'Attendance',
           style: TextStyle(
               fontSize: 24, fontWeight: FontWeight.bold, color: Colors.white),
         ),
