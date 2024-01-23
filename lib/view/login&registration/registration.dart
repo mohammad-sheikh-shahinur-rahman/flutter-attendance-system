@@ -122,7 +122,7 @@ class registration extends StatelessWidget {
                 ),
                 InkWell(
                   onTap: () {
-                    Get.to(login());
+                    Get.offAll(login());
                   },
                   child: Text(
                     "Login",

@@ -1,3 +1,4 @@
+import 'package:attendance/view/login&registration/forgotpassword.dart';
 import 'package:attendance/view/login&registration/registration.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -68,7 +69,9 @@ class login extends StatelessWidget {
               height: 15,
             ),
             InkWell(
-              onTap: () {},
+              onTap: () {
+                Get.to(forgotpassword());
+              },
               child: Text(
                 "Forgot Password?",
                 style: TextStyle(
