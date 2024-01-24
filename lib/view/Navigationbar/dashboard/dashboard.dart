@@ -1,5 +1,6 @@
 import 'dart:ffi';
 
+import 'package:attendance/view/Navigationbar/leaveapplication/leaveapplication.dart';
 import 'package:attendance/view/notification/notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -61,7 +62,12 @@ class dashboard extends StatelessWidget {
           ],
         ),
       ),
-      floatingActionButton: FloatingActionButton(onPressed: () {}),
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () {
+          Get.to(leaveapplication());
+        },
+        label: Text("Application"),
+      ),
     );
   }
 
