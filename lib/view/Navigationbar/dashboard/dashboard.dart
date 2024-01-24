@@ -22,11 +22,47 @@ class dashboard extends StatelessWidget {
         ),
       ),
       body: Container(
-        padding: EdgeInsets.fromLTRB(20, 50, 20, 20),
-        child: Column(
-          children: [],
+        padding: EdgeInsets.all(20),
+        child: GridView(
+          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: 2,
+            mainAxisSpacing: 10,
+            crossAxisSpacing: 10,
+          ),
+          children: [
+            Container(
+              color: Colors.amber,
+            ),
+            Container(
+              color: Colors.purple,
+            ),
+            Container(
+              color: Colors.amber,
+            ),
+            Container(
+              color: Colors.purple,
+            ),
+            Container(
+              color: Colors.amber,
+            ),
+            Container(
+              color: Colors.purple,
+            ),
+            Container(
+              color: Colors.amber,
+            ),
+            Container(
+              color: Colors.purple,
+            ),
+          ],
         ),
       ),
+    );
+  }
+
+  Widget card() {
+    return Card(
+      child: Text("data"),
     );
   }
 }

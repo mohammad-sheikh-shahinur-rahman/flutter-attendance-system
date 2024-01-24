@@ -34,6 +34,15 @@ class report extends StatelessWidget {
           child: Column(
             children: [
               mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
+              mycard(name: 'Abir'),
             ],
           ),
         ),
@@ -59,7 +68,7 @@ class report extends StatelessWidget {
               Text("Exit: 11.40")
             ],
           ),
-          trailing: Text("2min ago"),
+          trailing: Text("2h30m"),
         ),
       ),
     );
