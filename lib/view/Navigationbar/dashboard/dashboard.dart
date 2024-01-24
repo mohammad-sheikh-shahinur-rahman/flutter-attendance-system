@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:attendance/view/notification/notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -22,7 +24,7 @@ class dashboard extends StatelessWidget {
         ),
       ),
       body: Container(
-        padding: EdgeInsets.all(20),
+        padding: EdgeInsets.all(18),
         child: GridView(
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
             crossAxisCount: 2,
@@ -30,39 +32,76 @@ class dashboard extends StatelessWidget {
             crossAxisSpacing: 10,
           ),
           children: [
-            Container(
-              color: Colors.amber,
+            card(
+              title: "Check In",
+              icon: Icons.arrow_circle_right_outlined,
+              time: "10.20 pm",
             ),
-            Container(
-              color: Colors.purple,
+            card(
+              title: "Check Out",
+              icon: Icons.arrow_circle_up_outlined,
+              time: "11.20 pm",
             ),
-            Container(
-              color: Colors.amber,
+            card(
+              title: "Break Time",
+              icon: Icons.coffee,
+              time: "11.20 am",
             ),
-            Container(
-              color: Colors.purple,
+            card(
+              title: "Total Days",
+              icon: Icons.calendar_month,
+              time: "28 Days",
             ),
-            Container(
-              color: Colors.amber,
+            card(
+              title: "Total Leave",
+              icon: Icons.time_to_leave,
+              time: "10 Days",
             ),
-            Container(
-              color: Colors.purple,
-            ),
-            Container(
-              color: Colors.amber,
-            ),
-            Container(
-              color: Colors.purple,
-            ),
+            card(title: "Leave Balance", icon: Icons.balance, time: "6 Days")
           ],
         ),
       ),
+      floatingActionButton: FloatingActionButton(onPressed: () {}),
     );
   }
 
-  Widget card() {
-    return Card(
-      child: Text("data"),
+  Widget card({
+    required String title,
+    required dynamic icon,
+    required dynamic time,
+  }) {
+    return Container(
+      child: Padding(
+        padding: const EdgeInsets.all(23),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(icon),
+                SizedBox(
+                  width: 10,
+                ),
+                Text(
+                  title,
+                  style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
+                ),
+              ],
+            ),
+            Text(
+              "$time",
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+              ),
+            )
+          ],
+        ),
+      ),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        color: Color.fromARGB(255, 217, 195, 220),
+      ),
     );
   }
 }
