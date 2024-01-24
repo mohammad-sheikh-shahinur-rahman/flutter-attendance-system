@@ -58,7 +58,14 @@ class dashboard extends StatelessWidget {
               icon: Icons.time_to_leave,
               time: "10 Days",
             ),
-            card(title: "Leave Balance", icon: Icons.balance, time: "6 Days")
+            card(
+              title: "Leave Balance",
+              icon: Icons.balance,
+              time: "6 Days",
+            ),
+            SizedBox(
+              height: 15,
+            ),
           ],
         ),
       ),

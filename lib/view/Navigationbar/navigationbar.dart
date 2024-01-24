@@ -36,22 +36,16 @@ class navigationbar extends StatelessWidget {
                 ),
               ),
               Tab(
-                text: "Category",
-                icon: FaIcon(
-                  FontAwesomeIcons.list,
-                ),
+                text: "Report",
+                icon: Icon(Icons.padding_outlined),
               ),
               Tab(
-                text: "Cart",
-                icon: FaIcon(
-                  FontAwesomeIcons.cartPlus,
-                ),
+                text: "Activity",
+                icon: Icon(Icons.work),
               ),
               Tab(
                 text: "Profile",
-                icon: FaIcon(
-                  FontAwesomeIcons.person,
-                ),
+                icon: Icon(Icons.person),
               ),
             ],
           ),
