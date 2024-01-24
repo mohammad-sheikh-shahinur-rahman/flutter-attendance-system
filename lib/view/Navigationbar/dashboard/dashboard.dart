@@ -13,18 +13,13 @@ class dashboard extends StatelessWidget {
           leading: CircleAvatar(),
           title: Text("Tarikul Abir"),
           subtitle: Text("tarikulabir931@gmail.com"),
-        ),
-        actions: [
-          Padding(
-            padding: EdgeInsets.fromLTRB(0, 0, 10, 0),
-            child: InkWell(
-              onTap: () {
-                Get.to(notifications());
-              },
-              child: Icon(Icons.notifications),
-            ),
+          trailing: InkWell(
+            onTap: () {
+              Get.to(notifications());
+            },
+            child: Icon(Icons.notifications),
           ),
-        ],
+        ),
       ),
       body: Container(
         padding: EdgeInsets.fromLTRB(20, 50, 20, 20),

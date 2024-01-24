@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class notifications extends StatelessWidget {
   const notifications({super.key});
@@ -8,6 +9,36 @@ class notifications extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Notification"),
+      ),
+      body: SingleChildScrollView(
+        scrollDirection: Axis.vertical,
+        child: Container(
+          padding: EdgeInsets.all(20),
+          child: Column(
+            children: [
+              mycard(),
+              mycard(),
+              mycard(),
+              mycard(),
+              mycard(),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget mycard() {
+    return SizedBox(
+      width: Get.width,
+      height: 90,
+      child: Card(
+        child: ListTile(
+          leading: Icon(Icons.notifications),
+          title: Text("Attendance"),
+          subtitle: Text("bbkbkj jhjiojo jhiuhih giuhoui gii uguig huh"),
+          trailing: Text("2min ago"),
+        ),
       ),
     );
   }
