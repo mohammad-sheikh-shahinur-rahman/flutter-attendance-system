@@ -18,6 +18,7 @@ class login extends StatelessWidget {
           ),
         ),
         centerTitle: true,
+        elevation: 0,
       ),
       body: Container(
         alignment: Alignment.topLeft,

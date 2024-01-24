@@ -1,4 +1,5 @@
-import 'package:attendance/view/Navigationbar/dashboard/dashboard.dart';
+import 'package:attendance/view/Navigationbar/activity/activity.dart';
+import 'package:attendance/view/Navigationbar/home/home.dart';
 import 'package:attendance/view/Navigationbar/profile/profile.dart';
 import 'package:attendance/view/Navigationbar/report/report.dart';
 import 'package:flutter/material.dart';
@@ -9,12 +10,13 @@ class navigationbar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
-      length: 3,
+      length: 4,
       child: Scaffold(
         body: TabBarView(
           children: [
-            dashboard(),
+            home(),
             report(),
+            activity(),
             profile(),
           ],
         ),
@@ -29,12 +31,7 @@ class navigationbar extends StatelessWidget {
             unselectedLabelColor: Colors.black,
             labelColor: Colors.deepPurple,
             tabs: [
-              Tab(
-                text: "Home",
-                icon: FaIcon(
-                  FontAwesomeIcons.house,
-                ),
-              ),
+              Tab(text: "Home", icon: Icon(Icons.home)),
               Tab(
                 text: "Report",
                 icon: Icon(Icons.padding_outlined),

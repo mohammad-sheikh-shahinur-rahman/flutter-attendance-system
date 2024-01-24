@@ -5,8 +5,8 @@ import 'package:attendance/view/notification/notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-class dashboard extends StatelessWidget {
-  const dashboard({super.key});
+class home extends StatelessWidget {
+  const home({super.key});
 
   @override
   Widget build(BuildContext context) {
