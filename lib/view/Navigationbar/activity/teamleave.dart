@@ -30,10 +30,13 @@ class teamleave extends StatelessWidget {
       height: 90,
       child: Container(
         child: Card(
+          color: Color.fromARGB(255, 217, 195, 220),
           child: Column(
             children: [
               ListTile(
-                leading: CircleAvatar(),
+                leading: CircleAvatar(
+                  foregroundImage: AssetImage("assets/avater1.jpg"),
+                ),
                 title: Text("Date"),
                 subtitle: Text("Apr 15,2024 - Apr 15, 2024"),
                 trailing: Container(

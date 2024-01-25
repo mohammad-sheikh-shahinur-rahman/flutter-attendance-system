@@ -28,22 +28,18 @@ class myprofile extends StatelessWidget {
                   color: Color.fromARGB(255, 73, 19, 83),
                 ),
                 CircleAvatar(
-                  foregroundColor: Colors.grey,
-                  backgroundColor: Colors.grey,
-                  radius: 50,
+                  radius: 60,
+                  foregroundImage: AssetImage("assets/avater1.jpg"),
                 ),
-                // IconButton(
-                //   onPressed: () {},
-                //   icon: Icon(Icons.camera_alt_outlined),
-                // )
-                TextButton(
+                Positioned(
+                  top: 0,
+                  bottom: -90,
+                  left: 220,
+                  child: IconButton(
                     onPressed: () {},
-                    child: Text(
-                      "Change Picture",
-                      style: TextStyle(
-                        color: Colors.deepPurple,
-                      ),
-                    ))
+                    icon: Icon(Icons.camera_alt_outlined),
+                  ),
+                ),
               ],
             ),
             Title(

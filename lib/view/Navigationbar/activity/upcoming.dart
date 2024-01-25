@@ -30,6 +30,7 @@ class upcoming extends StatelessWidget {
       height: 170,
       child: Container(
         child: Card(
+          color: Color.fromARGB(255, 217, 195, 220),
           child: Column(
             children: [
               ListTile(

@@ -1,3 +1,5 @@
+import 'package:attendance/view/Navigationbar/home/home.dart';
+import 'package:attendance/view/Navigationbar/navigationbar.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -66,7 +68,9 @@ class leaveapplication extends StatelessWidget {
             ),
             Spacer(),
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Get.offAll(navigationbar());
+              },
               style: ElevatedButton.styleFrom(
                 fixedSize: Size(Get.width, 60),
                 backgroundColor: Colors.deepPurple,

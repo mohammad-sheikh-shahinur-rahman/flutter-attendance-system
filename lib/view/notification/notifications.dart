@@ -36,6 +36,7 @@ class notifications extends StatelessWidget {
       width: Get.width,
       height: 90,
       child: Card(
+        color: Color.fromARGB(255, 217, 195, 220),
         child: ListTile(
           leading: Icon(Icons.notifications),
           title: Text("Attendance"),

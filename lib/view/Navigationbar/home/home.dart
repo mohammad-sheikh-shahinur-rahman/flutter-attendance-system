@@ -14,7 +14,9 @@ class home extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: ListTile(
-          leading: CircleAvatar(),
+          leading: CircleAvatar(
+            foregroundImage: AssetImage("assets/avater1.jpg"),
+          ),
           title: Text("Tarikul Abir"),
           subtitle: Text("tarikulabir931@gmail.com"),
           trailing: InkWell(

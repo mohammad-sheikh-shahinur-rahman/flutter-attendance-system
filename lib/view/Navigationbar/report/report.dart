@@ -33,16 +33,12 @@ class report extends StatelessWidget {
           padding: EdgeInsets.all(20),
           child: Column(
             children: [
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
-              mycard(name: 'Abir'),
+              mycard(name: 'Tarikul Abir'),
+              mycard(name: 'Tarikul Abir'),
+              mycard(name: 'Tarikul Abir'),
+              mycard(name: 'Tarikul Abir'),
+              mycard(name: 'Tarikul Abir'),
+              mycard(name: 'Tarikul Abir'),
             ],
           ),
         ),
@@ -55,20 +51,34 @@ class report extends StatelessWidget {
       width: Get.width,
       height: 90,
       child: Card(
+        color: Color.fromARGB(255, 217, 195, 220),
         child: ListTile(
-          leading: CircleAvatar(),
-          title: Text(name),
+          leading: CircleAvatar(
+            foregroundImage: AssetImage("assets/avater1.jpg"),
+          ),
+          title: Text(
+            name,
+            style: TextStyle(fontWeight: FontWeight.bold),
+          ),
           subtitle: Row(
             children: [
               Text(
                 "Entry: 11.20",
-                style: TextStyle(color: Colors.green),
+                style: TextStyle(
+                  color: Colors.deepPurple,
+                ),
               ),
               Spacer(),
-              Text("Exit: 11.40")
+              Text(
+                "Exit: 11.40",
+                style: TextStyle(color: Colors.deepPurple),
+              )
             ],
           ),
-          trailing: Text("2h30m"),
+          trailing: Text(
+            "2h30m",
+            style: TextStyle(color: Colors.black),
+          ),
         ),
       ),
     );
