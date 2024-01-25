@@ -10,29 +10,45 @@ class activity extends StatelessWidget {
     return DefaultTabController(
       length: 3,
       child: Scaffold(
-          appBar: AppBar(
-            title: Text(
-              "Activity",
-              style: TextStyle(
-                fontWeight: FontWeight.bold,
-              ),
+        appBar: AppBar(
+          title: Text(
+            "Activity",
+            style: TextStyle(
+              fontWeight: FontWeight.bold,
             ),
-            centerTitle: true,
-            elevation: 0,
           ),
-          body: TabBar(
-            tabs: [
-              Tab(
-                text: "Home",
+          centerTitle: true,
+          elevation: 0,
+        ),
+        body: Column(
+          children: [
+            TabBar(
+              padding: EdgeInsets.all(10),
+              labelColor: Colors.black,
+              tabs: [
+                Tab(
+                  text: "Home",
+                ),
+                Tab(
+                  text: "Home",
+                ),
+                Tab(
+                  text: "Home",
+                )
+              ],
+            ),
+            Expanded(
+              child: TabBarView(
+                children: [
+                  post(),
+                  upcoming(),
+                  post(),
+                ],
               ),
-              Tab(
-                text: "Home",
-              ),
-              Tab(
-                text: "Home",
-              )
-            ],
-          )),
+            )
+          ],
+        ),
+      ),
     );
   }
 }
