@@ -1,4 +1,5 @@
 import 'package:attendance/view/Navigationbar/activity/post.dart';
+import 'package:attendance/view/Navigationbar/activity/teamleave.dart';
 import 'package:attendance/view/Navigationbar/activity/upcoming.dart';
 import 'package:flutter/material.dart';
 
@@ -27,22 +28,22 @@ class activity extends StatelessWidget {
               labelColor: Colors.black,
               tabs: [
                 Tab(
-                  text: "Home",
+                  text: "Upcoming",
                 ),
                 Tab(
-                  text: "Home",
+                  text: "Post",
                 ),
                 Tab(
-                  text: "Home",
+                  text: "Team Leave",
                 )
               ],
             ),
             Expanded(
               child: TabBarView(
                 children: [
-                  post(),
                   upcoming(),
                   post(),
+                  teamleave(),
                 ],
               ),
             )
