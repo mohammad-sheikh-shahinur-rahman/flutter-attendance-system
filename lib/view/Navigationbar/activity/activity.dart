@@ -7,54 +7,32 @@ class activity extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(
-          "Activity",
-          style: TextStyle(
-            fontWeight: FontWeight.bold,
+    return DefaultTabController(
+      length: 3,
+      child: Scaffold(
+          appBar: AppBar(
+            title: Text(
+              "Activity",
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            centerTitle: true,
+            elevation: 0,
           ),
-        ),
-        centerTitle: true,
-        elevation: 0,
-      ),
-      body: Container(
-        padding: EdgeInsets.all(10),
-        child: Column(
-          children: [
-            Container(
-              height: 60,
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.all(
-                  Radius.circular(80),
-                ),
+          body: TabBar(
+            tabs: [
+              Tab(
+                text: "Home",
               ),
-              child: TabBar(
-                labelColor: Colors.black,
-                tabs: [
-                  Tab(
-                    text: "All",
-                  ),
-                  Tab(
-                    text: "Poets",
-                  ),
-                ],
+              Tab(
+                text: "Home",
               ),
-            ),
-            SizedBox(
-              height: 15,
-            ),
-            Expanded(
-              child: TabBarView(
-                children: [
-                  upcoming(),
-                  post(),
-                ],
-              ),
-            )
-          ],
-        ),
-      ),
+              Tab(
+                text: "Home",
+              )
+            ],
+          )),
     );
   }
 }
