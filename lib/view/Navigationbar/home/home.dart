@@ -33,30 +33,77 @@ class home extends StatelessWidget {
             crossAxisSpacing: 10,
           ),
           children: [
-            card(
-              title: "Check In",
-              icon: Icons.arrow_circle_right_outlined,
-              time: "10.20 pm",
+            //Check in
+            Container(
+              child: Padding(
+                padding: const EdgeInsets.all(23),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.arrow_circle_up_outlined,
+                        ),
+                        SizedBox(
+                          width: 10,
+                        ),
+                        Text(
+                          "Check In",
+                          style: TextStyle(
+                              fontWeight: FontWeight.bold, fontSize: 15),
+                        ),
+                      ],
+                    ),
+                    Text(
+                      "12.20 am",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                color: Color.fromARGB(255, 217, 195, 220),
+              ),
             ),
+            //Check Out
             card(
               title: "Check Out",
               icon: Icons.arrow_circle_up_outlined,
               time: "11.20 pm",
             ),
+            //Break Time
             card(
               title: "Break Time",
               icon: Icons.coffee,
               time: "11.20 am",
             ),
+            //Total Attendance
             card(
               title: "Total Days",
               icon: Icons.calendar_month,
               time: "28 Days",
             ),
+            //Total number of leave
             card(
               title: "Total Leave",
               icon: Icons.time_to_leave,
               time: "10 Days",
+            ),
+            //Remain Leave
+            card(
+              title: "Leave Balance",
+              icon: Icons.balance,
+              time: "6 Days",
+            ),
+            card(
+              title: "Leave Balance",
+              icon: Icons.balance,
+              time: "6 Days",
             ),
             card(
               title: "Leave Balance",
@@ -73,7 +120,7 @@ class home extends StatelessWidget {
         onPressed: () {
           Get.to(leaveapplication());
         },
-        label: Text("Application"),
+        label: Text("Apply Leave"),
       ),
     );
   }
