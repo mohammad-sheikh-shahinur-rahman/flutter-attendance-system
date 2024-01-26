@@ -73,13 +73,13 @@ class leaveapplication extends StatelessWidget {
               },
               style: ElevatedButton.styleFrom(
                 fixedSize: Size(Get.width, 60),
-                backgroundColor: Colors.deepPurple,
+                backgroundColor: Color.fromARGB(255, 217, 195, 220),
               ),
               child: Text(
                 "Apply",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
-                  color: Colors.white,
+                  color: Colors.black,
                 ),
               ),
             ),

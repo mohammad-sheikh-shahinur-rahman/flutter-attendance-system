@@ -43,11 +43,11 @@ class passwordchanged extends StatelessWidget {
             ),
             ElevatedButton(
                 onPressed: () {
-                  Get.to(login());
+                  Get.offAll(login());
                 },
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.deepPurple,
-                  fixedSize: Size(Get.width, 50),
+                  backgroundColor: Color.fromARGB(255, 217, 195, 220),
+                  fixedSize: Size(Get.width, 60),
                   shape: ContinuousRectangleBorder(
                     borderRadius: BorderRadius.circular(20),
                   ),
@@ -55,7 +55,7 @@ class passwordchanged extends StatelessWidget {
                 child: Text(
                   "Login",
                   style: TextStyle(
-                    color: Colors.white,
+                    color: Colors.black,
                     fontWeight: FontWeight.bold,
                   ),
                 ))

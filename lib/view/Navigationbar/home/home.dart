@@ -123,7 +123,14 @@ class home extends StatelessWidget {
         onPressed: () {
           Get.to(leaveapplication());
         },
-        label: Text("Apply Leave"),
+        backgroundColor: Color.fromARGB(255, 146, 122, 149),
+        label: Text(
+          "Apply Leave",
+          style: TextStyle(
+            color: Colors.black,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
       ),
     );
   }

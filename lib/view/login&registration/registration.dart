@@ -31,7 +31,8 @@ class registration extends StatelessWidget {
                       Radius.circular(6),
                     ),
                   ),
-                  hintText: 'Your Name'),
+                  label: Text("First Name"),
+                  hintText: 'First Name'),
             ),
             SizedBox(
               height: 20,
@@ -43,11 +44,8 @@ class registration extends StatelessWidget {
                       Radius.circular(6),
                     ),
                   ),
-                  hintText: 'Your Email'),
-              validator: (String? value) {
-                return;
-                //(value != null && value.contains('@'));
-              },
+                  label: Text("Last Name"),
+                  hintText: 'Last Name'),
             ),
             SizedBox(
               height: 20,
@@ -59,20 +57,8 @@ class registration extends StatelessWidget {
                       Radius.circular(6),
                     ),
                   ),
-                  hintText: 'Your Name'),
-            ),
-            SizedBox(
-              height: 20,
-            ),
-            TextFormField(
-              obscureText: true,
-              decoration: InputDecoration(
-                  border: OutlineInputBorder(
-                    borderRadius: BorderRadius.all(
-                      Radius.circular(6),
-                    ),
-                  ),
-                  hintText: 'Your Password'),
+                  label: Text("Email"),
+                  hintText: 'Email'),
             ),
             SizedBox(
               height: 20,
@@ -85,7 +71,22 @@ class registration extends StatelessWidget {
                       Radius.circular(6),
                     ),
                   ),
-                  hintText: 'Your Password'),
+                  label: Text("Password"),
+                  hintText: 'Password'),
+            ),
+            SizedBox(
+              height: 20,
+            ),
+            TextFormField(
+              obscureText: true,
+              decoration: InputDecoration(
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.all(
+                      Radius.circular(6),
+                    ),
+                  ),
+                  label: Text("Confirm Password"),
+                  hintText: 'Confirm Password'),
             ),
             SizedBox(
               height: 20,
@@ -94,7 +95,9 @@ class registration extends StatelessWidget {
               height: 20,
             ),
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Get.to(login());
+              },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Color.fromARGB(255, 217, 195, 220),
                 fixedSize: Size(MediaQuery.of(context).size.width, 60),

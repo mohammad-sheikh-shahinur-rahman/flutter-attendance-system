@@ -53,7 +53,7 @@ class forgotpassword extends StatelessWidget {
                 shape: ContinuousRectangleBorder(
                   borderRadius: BorderRadius.circular(20),
                 ),
-                backgroundColor: Colors.deepPurple,
+                backgroundColor: Color.fromARGB(255, 217, 195, 220),
                 fixedSize: Size(Get.width, 60),
               ),
               child: Text(
@@ -61,7 +61,7 @@ class forgotpassword extends StatelessWidget {
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 15,
-                  color: Colors.white,
+                  color: Colors.black,
                 ),
               ),
             )

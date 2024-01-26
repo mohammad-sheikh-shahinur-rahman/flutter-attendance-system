@@ -1,4 +1,6 @@
+import 'package:attendance/view/Navigationbar/profile/profile.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class myprofile extends StatelessWidget {
   const myprofile({Key? key}) : super(key: key);
@@ -151,15 +153,17 @@ class myprofile extends StatelessWidget {
                 width: MediaQuery.of(context).size.width,
                 child: ElevatedButton(
                   style: ButtonStyle(
-                      //shape: ,
-                      backgroundColor:
-                          MaterialStatePropertyAll(Colors.deepPurple)),
+                    //shape: ,
+                    backgroundColor: MaterialStatePropertyAll(
+                      Color.fromARGB(255, 217, 195, 220),
+                    ),
+                  ),
                   onPressed: () {},
                   child: Text(
                     "Save Changes",
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                      color: Colors.black,
                     ),
                   ),
                 ),
