@@ -36,11 +36,18 @@ class upcoming extends StatelessWidget {
               ListTile(
                 title: Text("Date"),
                 subtitle: Text("Apr 15,2024 - Apr 15, 2024"),
-                trailing: Text("Approved"),
+                trailing: Text(
+                  "Approved",
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(10, 0, 10, 0),
-                child: Divider(),
+                child: Divider(
+                  color: Colors.grey,
+                ),
               ),
               ListTile(
                 title: Text("Apply Days"),
