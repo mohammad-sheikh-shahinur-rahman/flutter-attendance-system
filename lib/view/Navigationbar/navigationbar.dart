@@ -29,7 +29,7 @@ class navigationbar extends StatelessWidget {
             unselectedLabelStyle:
                 TextStyle(fontSize: 12, fontWeight: FontWeight.normal),
             unselectedLabelColor: Colors.black,
-            labelColor: Colors.deepPurple,
+            labelColor: Color.fromARGB(255, 217, 195, 220),
             tabs: [
               Tab(text: "Home", icon: Icon(Icons.home)),
               Tab(

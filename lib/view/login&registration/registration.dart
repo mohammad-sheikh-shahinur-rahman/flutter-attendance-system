@@ -96,13 +96,14 @@ class registration extends StatelessWidget {
             ElevatedButton(
               onPressed: () {},
               style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.deepPurple,
-                  fixedSize: Size(MediaQuery.of(context).size.width, 60)),
+                backgroundColor: Color.fromARGB(255, 217, 195, 220),
+                fixedSize: Size(MediaQuery.of(context).size.width, 60),
+              ),
               child: Text(
                 "Registration",
                 style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: Colors.white,
+                    color: Colors.black,
                     fontSize: 20),
               ),
             ),
@@ -128,8 +129,8 @@ class registration extends StatelessWidget {
                     "Login",
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
-                      fontSize: 20,
-                      color: Colors.deepPurple,
+                      fontSize: 15,
+                      color: Colors.black,
                     ),
                   ),
                 )

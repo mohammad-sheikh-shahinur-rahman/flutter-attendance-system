@@ -69,12 +69,15 @@ class _oneboardingState extends State<oneboarding> {
                       Get.off(registration());
                     },
                     style: ElevatedButton.styleFrom(
-                        fixedSize: Size(Get.width, 30),
-                        backgroundColor: Colors.deepPurple),
+                      fixedSize: Size(Get.width, 50),
+                      backgroundColor: Color.fromARGB(255, 217, 195, 220),
+                    ),
                     child: Text(
                       "Continue",
                       style: TextStyle(
-                          fontWeight: FontWeight.bold, color: Colors.white),
+                        fontWeight: FontWeight.bold,
+                        color: Colors.black,
+                      ),
                     ),
                   ),
                 ),
@@ -88,12 +91,14 @@ class _oneboardingState extends State<oneboarding> {
                       Get.off(login());
                     },
                     style: ElevatedButton.styleFrom(
-                        fixedSize: Size(Get.width, 30),
-                        backgroundColor: Colors.white),
+                      fixedSize: Size(Get.width, 50),
+                      backgroundColor: Colors.white,
+                    ),
                     child: Text(
                       "Sign in",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
+                        color: Colors.black,
                       ),
                     ),
                   ),
@@ -157,13 +162,14 @@ class _oneboardingState extends State<oneboarding> {
                       Get.off(registration());
                     },
                     style: ElevatedButton.styleFrom(
-                        fixedSize: Size(Get.width, 30),
-                        backgroundColor: Colors.deepPurple),
+                      fixedSize: Size(Get.width, 50),
+                      backgroundColor: Color.fromARGB(255, 217, 195, 220),
+                    ),
                     child: Text(
                       "Continue",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
-                        color: Colors.white,
+                        color: Colors.black,
                       ),
                     ),
                   ),
@@ -178,12 +184,13 @@ class _oneboardingState extends State<oneboarding> {
                       Get.off(login());
                     },
                     style: ElevatedButton.styleFrom(
-                        fixedSize: Size(Get.width, 30),
+                        fixedSize: Size(Get.width, 50),
                         backgroundColor: Colors.white),
                     child: Text(
                       "Sign in",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
+                        color: Colors.black,
                       ),
                     ),
                   ),
@@ -245,12 +252,15 @@ class _oneboardingState extends State<oneboarding> {
                   child: ElevatedButton(
                       onPressed: () {},
                       style: ElevatedButton.styleFrom(
-                          fixedSize: Size(Get.width, 30),
-                          backgroundColor: Colors.deepPurple),
+                        fixedSize: Size(Get.width, 50),
+                        backgroundColor: Color.fromARGB(255, 217, 195, 220),
+                      ),
                       child: Text(
                         "Continue",
                         style: TextStyle(
-                            fontWeight: FontWeight.bold, color: Colors.white),
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black,
+                        ),
                       )),
                 ),
               ),
@@ -261,12 +271,13 @@ class _oneboardingState extends State<oneboarding> {
                   child: ElevatedButton(
                       onPressed: () {},
                       style: ElevatedButton.styleFrom(
-                          fixedSize: Size(Get.width, 30),
+                          fixedSize: Size(Get.width, 50),
                           backgroundColor: Colors.white),
                       child: Text(
                         "Sign in",
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
+                          color: Colors.black,
                         ),
                       )),
                 ),

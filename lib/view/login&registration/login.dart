@@ -91,7 +91,7 @@ class login extends StatelessWidget {
               },
               style: ElevatedButton.styleFrom(
                   fixedSize: Size(MediaQuery.of(context).size.width, 60),
-                  backgroundColor: Colors.deepPurple,
+                  backgroundColor: Color.fromARGB(255, 217, 195, 220),
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(20),
                   ),
@@ -99,8 +99,9 @@ class login extends StatelessWidget {
               child: Text(
                 "Login",
                 style: TextStyle(
-                  color: Colors.white,
+                  color: Colors.black,
                   fontWeight: FontWeight.bold,
+                  fontSize: 20,
                 ),
               ),
             ),
@@ -116,7 +117,7 @@ class login extends StatelessWidget {
                     "Don't have an account?",
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
-                      fontSize: 20,
+                      fontSize: 15,
                       color: Colors.grey,
                     ),
                   ),
@@ -128,8 +129,8 @@ class login extends StatelessWidget {
                       "Sign Up",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
-                        fontSize: 20,
-                        color: Colors.deepPurple,
+                        fontSize: 15,
+                        color: Colors.black,
                       ),
                     ),
                   ),

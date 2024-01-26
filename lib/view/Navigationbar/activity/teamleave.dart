@@ -41,7 +41,7 @@ class teamleave extends StatelessWidget {
                 title: Text("Tarikul Abir"),
                 subtitle: Text("Apr 15,2024 - Apr 15, 2024"),
                 trailing: Container(
-                  color: Colors.green,
+                  color: const Color.fromARGB(255, 105, 165, 107),
                   padding: const EdgeInsets.all(8.0),
                   child: Text(
                     "Approved",
