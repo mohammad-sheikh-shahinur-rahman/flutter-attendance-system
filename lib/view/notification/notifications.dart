@@ -19,11 +19,21 @@ class notifications extends StatelessWidget {
           padding: EdgeInsets.all(20),
           child: Column(
             children: [
-              mycard(),
-              mycard(),
-              mycard(),
-              mycard(),
-              mycard(),
+              mycard(
+                title: "Check In",
+                subtitle: "Checked in on time",
+                time: "2min",
+              ),
+              mycard(
+                title: "Password Changed",
+                subtitle: "Password changed successful",
+                time: "2min",
+              ),
+              mycard(
+                title: "Break",
+                subtitle: "Break Start",
+                time: "2min",
+              ),
             ],
           ),
         ),
@@ -31,7 +41,8 @@ class notifications extends StatelessWidget {
     );
   }
 
-  Widget mycard() {
+  Widget mycard(
+      {required String title, required String subtitle, required String time}) {
     return SizedBox(
       width: Get.width,
       height: 90,
@@ -39,9 +50,9 @@ class notifications extends StatelessWidget {
         color: Color.fromARGB(255, 217, 195, 220),
         child: ListTile(
           leading: Icon(Icons.notifications),
-          title: Text("Attendance"),
-          subtitle: Text("bbkbkj jhjiojo jhiuhih giuhoui gii uguig huh"),
-          trailing: Text("2min ago"),
+          title: Text(title),
+          subtitle: Text(subtitle),
+          trailing: Text(time),
         ),
       ),
     );

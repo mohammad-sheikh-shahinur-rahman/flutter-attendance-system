@@ -6,7 +6,6 @@ import 'package:attendance/view/Navigationbar/leaveapplication/leaveapplication.
 import 'package:attendance/view/notification/notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:action_slider/action_slider.dart';
 
 class home extends StatelessWidget {
   const home({super.key});
@@ -144,7 +143,7 @@ class home extends StatelessWidget {
                       ],
                     ),
                     Text(
-                      "12.20 am",
+                      "Total: 32 min",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                       ),
