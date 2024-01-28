@@ -40,7 +40,7 @@ class profile extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
-                subtitle: Text("Lead Software Engineer"),
+                subtitle: Text("Software Engineer"),
                 trailing: Padding(
                   padding: const EdgeInsets.fromLTRB(75, 0, 0, 0),
                   child: TextButton(

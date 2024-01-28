@@ -66,7 +66,7 @@ class leaveapplication extends StatelessWidget {
                   ),
                   hintText: 'Reason for Leave'),
             ),
-            Spacer(),
+            //Spacer(),
             ElevatedButton(
               onPressed: () {
                 Get.offAll(navigationbar());

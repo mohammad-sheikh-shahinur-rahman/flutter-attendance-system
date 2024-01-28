@@ -49,9 +49,6 @@ class home extends StatelessWidget {
                         Icon(
                           Icons.arrow_circle_up_outlined,
                         ),
-                        SizedBox(
-                          width: 10,
-                        ),
                         Text(
                           "Check In",
                           style: TextStyle(
@@ -65,6 +62,7 @@ class home extends StatelessWidget {
                         fontWeight: FontWeight.bold,
                       ),
                     ),
+                    //Slide Button
                   ],
                 ),
               ),
@@ -141,6 +139,7 @@ class home extends StatelessWidget {
     required dynamic time,
   }) {
     return Container(
+      width: Get.width,
       child: Padding(
         padding: const EdgeInsets.all(23),
         child: Column(
@@ -150,9 +149,6 @@ class home extends StatelessWidget {
             Row(
               children: [
                 Icon(icon),
-                SizedBox(
-                  width: 10,
-                ),
                 Text(
                   title,
                   style: TextStyle(fontWeight: FontWeight.bold, fontSize: 15),
