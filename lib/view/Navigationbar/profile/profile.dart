@@ -64,9 +64,12 @@ class profile extends StatelessWidget {
                                   ),
                                 ),
                                 ListTile(
-                                  title: Text("Logout"),
-                                  subtitle: Text(
-                                      "Learn lpsum is simply dummy text of the printing and typesetting industry."),
+                                  title: Text(
+                                    "Logout",
+                                    style:
+                                        TextStyle(fontWeight: FontWeight.bold),
+                                  ),
+                                  subtitle: Text(""),
                                 ),
                                 SizedBox(
                                   height: 10,
@@ -84,6 +87,7 @@ class profile extends StatelessWidget {
                                       style: TextStyle(
                                         fontWeight: FontWeight.bold,
                                         fontSize: 15,
+                                        color: Colors.black,
                                       ),
                                     ),
                                   ),
@@ -123,6 +127,32 @@ class profile extends StatelessWidget {
                   ),
                 ),
               ),
+            ),
+          ),
+          SizedBox(
+            height: 10,
+          ),
+          Container(
+            child: profilebutton(
+              name: "My Profile",
+              symble: CupertinoIcons.person,
+              myontap: () {
+                //Get.toNamed(RoutesName.usersmyorder);
+                Get.to(myprofile());
+              },
+            ),
+          ),
+          SizedBox(
+            height: 10,
+          ),
+          Container(
+            child: profilebutton(
+              name: "Change Password",
+              symble: CupertinoIcons.person,
+              myontap: () {
+                //Get.toNamed(RoutesName.usersmyorder);
+                Get.to(myprofile());
+              },
             ),
           ),
           SizedBox(

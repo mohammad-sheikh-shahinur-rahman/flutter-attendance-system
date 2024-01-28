@@ -16,6 +16,7 @@ class _oneboardingState extends State<oneboarding> {
   late int index;
   late Material materialButton;
   final onboardingPagesList = [
+    //1st page model
     PageModel(
       widget: DecoratedBox(
         decoration: BoxDecoration(
@@ -31,19 +32,19 @@ class _oneboardingState extends State<oneboarding> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Padding(
-                padding: const EdgeInsets.all(40),
+                padding: const EdgeInsets.all(20),
                 child: Image(
-                    width: Get.width,
-                    height: Get.height * 0.5,
-                    image: NetworkImage(
-                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                  width: Get.width,
+                  height: Get.height / 2,
+                  image: AssetImage('assets/Frameh.png'),
+                ),
               ),
               const Padding(
-                padding: EdgeInsets.symmetric(horizontal: 45.0),
+                padding: EdgeInsets.all(20),
                 child: Align(
                   alignment: Alignment.center,
                   child: Text(
-                    'New reading books will be easier',
+                    'Confirm Your Attendence',
                     style: TextStyle(fontWeight: FontWeight.bold, fontSize: 25),
                     textAlign: TextAlign.center,
                   ),
@@ -109,6 +110,7 @@ class _oneboardingState extends State<oneboarding> {
         ),
       ),
     ),
+    //2nd PageModel
     PageModel(
       widget: DecoratedBox(
         decoration: BoxDecoration(
@@ -126,10 +128,10 @@ class _oneboardingState extends State<oneboarding> {
               Padding(
                 padding: const EdgeInsets.all(40),
                 child: Image(
-                    width: Get.width,
-                    height: Get.height * 0.5,
-                    image: NetworkImage(
-                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                  width: Get.width,
+                  height: Get.height / 2,
+                  image: AssetImage('assets/Frameh.png'),
+                ),
               ),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 45.0),
@@ -201,6 +203,7 @@ class _oneboardingState extends State<oneboarding> {
         ),
       ),
     ),
+    //3rd PageModel
     PageModel(
       widget: DecoratedBox(
         decoration: BoxDecoration(
@@ -218,10 +221,10 @@ class _oneboardingState extends State<oneboarding> {
               Padding(
                 padding: const EdgeInsets.all(40),
                 child: Image(
-                    width: Get.width,
-                    height: Get.height * 0.5,
-                    image: NetworkImage(
-                        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjMG9mJCo-3BUGr4ryHLw9P29SchAwyaEKoneR7w9H3QBEyy41n3dW0H9uiPnkKBCoPNo&usqp=CAU")),
+                  width: Get.width,
+                  height: Get.height / 2,
+                  image: AssetImage('assets/Frameh.png'),
+                ),
               ),
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 45.0),
@@ -292,7 +295,7 @@ class _oneboardingState extends State<oneboarding> {
   @override
   void initState() {
     super.initState();
-    materialButton = _skipButton();
+    //materialButton = _skipButton();
     index = 0;
   }
 
@@ -319,29 +322,11 @@ class _oneboardingState extends State<oneboarding> {
     );
   }
 
-  Material get _signupButton {
-    return Material(
-      borderRadius: defaultProceedButtonBorderRadius,
-      color: defaultProceedButtonColor,
-      child: InkWell(
-        borderRadius: defaultProceedButtonBorderRadius,
-        onTap: () {},
-        child: const Padding(
-          padding: defaultProceedButtonPadding,
-          child: Text(
-            'Sign up',
-            style: defaultProceedButtonTextStyle,
-          ),
-        ),
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
+      title: 'Attendance',
       theme: ThemeData(
         primarySwatch: Colors.blue,
         visualDensity: VisualDensity.adaptivePlatformDensity,
@@ -380,9 +365,6 @@ class _oneboardingState extends State<oneboarding> {
                           ),
                         ),
                       ),
-                      index == pagesLength - 1
-                          ? _signupButton
-                          : _skipButton(setIndex: setIndex)
                     ],
                   ),
                 ),

@@ -68,6 +68,7 @@ flutter:
   assets:
    - assets/Group.png
    - assets/avater1.jpg
+   - assets/Frameh.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/assets-and-images/#resolution-aware

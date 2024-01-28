@@ -192,7 +192,7 @@ class home extends StatelessWidget {
             card(
               title: "Total Days",
               icon: Icons.calendar_month,
-              time: "28 Days",
+              time: "28 Working Days",
             ),
             //Total number of leave
             card(
