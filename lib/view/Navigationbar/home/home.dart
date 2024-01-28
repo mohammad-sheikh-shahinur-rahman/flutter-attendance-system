@@ -1,10 +1,12 @@
 import 'dart:ffi';
+import 'dart:math';
 
+import 'package:action_slider/action_slider.dart';
 import 'package:attendance/view/Navigationbar/leaveapplication/leaveapplication.dart';
 import 'package:attendance/view/notification/notifications.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:slidable_button/slidable_button.dart';
+import 'package:action_slider/action_slider.dart';
 
 class home extends StatelessWidget {
   const home({super.key});
@@ -13,6 +15,7 @@ class home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        elevation: 0,
         title: ListTile(
           leading: CircleAvatar(
             foregroundImage: AssetImage("assets/avater1.jpg"),
@@ -62,7 +65,14 @@ class home extends StatelessWidget {
                         fontWeight: FontWeight.bold,
                       ),
                     ),
+                    Spacer(),
                     //Slide Button
+                    ActionSlider.standard(
+                      height: 40,
+                      width: Get.width,
+                      child: Text("Check In"),
+                      action: (controller) async {},
+                    )
                   ],
                 ),
               ),
@@ -72,16 +82,112 @@ class home extends StatelessWidget {
               ),
             ),
             //Check Out
-            card(
-              title: "Check Out",
-              icon: Icons.arrow_circle_up_outlined,
-              time: "11.20 pm",
+            Container(
+              child: Padding(
+                padding: const EdgeInsets.all(23),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.arrow_circle_up_outlined,
+                        ),
+                        Text(
+                          "Check Out",
+                          style: TextStyle(
+                              fontWeight: FontWeight.bold, fontSize: 15),
+                        ),
+                      ],
+                    ),
+                    Text(
+                      "12.20 am",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    Spacer(),
+                    //Slide Button
+                    ActionSlider.standard(
+                      height: 40,
+                      width: Get.width,
+                      child: Text("Check Out"),
+                      action: (controller) async {},
+                    )
+                  ],
+                ),
+              ),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                color: Color.fromARGB(255, 217, 195, 220),
+              ),
             ),
             //Break Time
-            card(
-              title: "Break Time",
-              icon: Icons.coffee,
-              time: "11.20 am",
+            Container(
+              child: Padding(
+                padding: const EdgeInsets.all(23),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Icon(
+                          Icons.coffee,
+                        ),
+                        Text(
+                          "Break Time",
+                          style: TextStyle(
+                              fontWeight: FontWeight.bold, fontSize: 15),
+                        ),
+                      ],
+                    ),
+                    Text(
+                      "12.20 am",
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    Spacer(),
+                    //Slide Button
+                    ActionSlider.dual(
+                      backgroundBorderRadius: BorderRadius.circular(20.0),
+                      foregroundBorderRadius: BorderRadius.circular(20.0),
+                      width: Get.width,
+                      height: 40,
+                      startChild: Text("Start"),
+                      endChild: Text("End"),
+                      icon: Padding(
+                        padding: const EdgeInsets.only(right: 2.0),
+                        child: Transform.rotate(
+                          angle: 0.5 * pi,
+                          child:
+                              const Icon(Icons.unfold_more_rounded, size: 28.0),
+                        ),
+                      ),
+                      startAction: (controller) async {
+                        controller.loading(); //starts loading animation
+                        await Future.delayed(const Duration(seconds: 3));
+                        controller.success(); //starts success animation
+                        await Future.delayed(const Duration(seconds: 1));
+                        controller.reset(); //resets the slider
+                      },
+                      endAction: (controller) async {
+                        controller.loading(); //starts loading animation
+                        await Future.delayed(const Duration(seconds: 3));
+                        controller.success(); //starts success animation
+                        await Future.delayed(const Duration(seconds: 1));
+                        controller.reset(); //resets the slider
+                      },
+                    )
+                  ],
+                ),
+              ),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                color: Color.fromARGB(255, 217, 195, 220),
+              ),
             ),
             //Total Attendance
             card(

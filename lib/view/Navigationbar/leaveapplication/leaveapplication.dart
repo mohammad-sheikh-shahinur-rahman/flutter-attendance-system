@@ -20,6 +20,7 @@ class leaveapplication extends StatelessWidget {
       body: Container(
         padding: EdgeInsets.all(20),
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             TextFormField(
               decoration: InputDecoration(
@@ -66,7 +67,7 @@ class leaveapplication extends StatelessWidget {
                   ),
                   hintText: 'Reason for Leave'),
             ),
-            //Spacer(),
+            Spacer(),
             ElevatedButton(
               onPressed: () {
                 Get.offAll(navigationbar());
