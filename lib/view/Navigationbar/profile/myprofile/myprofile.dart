@@ -1,6 +1,6 @@
-import 'package:attendance/view/Navigationbar/activity/post.dart';
-import 'package:attendance/view/Navigationbar/activity/teamleave.dart';
-import 'package:attendance/view/Navigationbar/activity/upcoming.dart';
+import 'package:attendance/view/Navigationbar/profile/myprofile/documents.dart';
+import 'package:attendance/view/Navigationbar/profile/myprofile/personal.dart';
+import 'package:attendance/view/Navigationbar/profile/myprofile/professional.dart';
 import 'package:flutter/material.dart';
 
 class myprofile extends StatelessWidget {
@@ -13,7 +13,7 @@ class myprofile extends StatelessWidget {
       child: Scaffold(
         appBar: AppBar(
           title: Text(
-            "Activity",
+            "My Profile",
             style: TextStyle(
               fontWeight: FontWeight.bold,
             ),
@@ -28,22 +28,22 @@ class myprofile extends StatelessWidget {
               labelColor: Colors.black,
               tabs: [
                 Tab(
-                  text: "Upcoming",
+                  text: "Personal",
                 ),
                 Tab(
-                  text: "Post",
+                  text: "Professional",
                 ),
                 Tab(
-                  text: "Team Leave",
+                  text: "Documents",
                 )
               ],
             ),
             Expanded(
               child: TabBarView(
                 children: [
-                  upcoming(),
-                  post(),
-                  teamleave(),
+                  personal(),
+                  professional(),
+                  documents(),
                 ],
               ),
             )

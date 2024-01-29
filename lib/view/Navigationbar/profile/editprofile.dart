@@ -1,6 +1,4 @@
-import 'package:attendance/view/Navigationbar/profile/profile.dart';
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
 
 class editprofile extends StatelessWidget {
   const editprofile({Key? key}) : super(key: key);
