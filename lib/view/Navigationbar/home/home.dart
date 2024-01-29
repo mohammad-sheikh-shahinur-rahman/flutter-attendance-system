@@ -20,7 +20,7 @@ class home extends StatelessWidget {
             foregroundImage: AssetImage("assets/avater1.jpg"),
           ),
           title: Text("Tarikul Abir"),
-          subtitle: Text("tarikulabir931@gmail.com"),
+          subtitle: Text("abcd@gmail.com"),
           trailing: InkWell(
             onTap: () {
               Get.to(notifications());
@@ -41,7 +41,7 @@ class home extends StatelessWidget {
             //Check in
             Container(
               child: Padding(
-                padding: const EdgeInsets.all(23),
+                padding: const EdgeInsets.all(15),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -83,7 +83,7 @@ class home extends StatelessWidget {
             //Check Out
             Container(
               child: Padding(
-                padding: const EdgeInsets.all(23),
+                padding: const EdgeInsets.all(15),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -125,7 +125,7 @@ class home extends StatelessWidget {
             //Break Time
             Container(
               child: Padding(
-                padding: const EdgeInsets.all(23),
+                padding: const EdgeInsets.all(15),
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -246,7 +246,7 @@ class home extends StatelessWidget {
     return Container(
       width: Get.width,
       child: Padding(
-        padding: const EdgeInsets.all(23),
+        padding: const EdgeInsets.all(15),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.start,
