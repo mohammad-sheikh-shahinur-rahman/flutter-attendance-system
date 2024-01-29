@@ -41,6 +41,19 @@ class leaveapplication extends StatelessWidget {
                       Radius.circular(6),
                     ),
                   ),
+                  hintText: 'Contact NNumber'),
+            ),
+            SizedBox(
+              height: 15,
+            ),
+            TextFormField(
+              decoration: InputDecoration(
+                  suffixIcon: Icon(Icons.calendar_month_rounded),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.all(
+                      Radius.circular(6),
+                    ),
+                  ),
                   hintText: 'Start Date'),
             ),
             SizedBox(
@@ -48,6 +61,7 @@ class leaveapplication extends StatelessWidget {
             ),
             TextFormField(
               decoration: InputDecoration(
+                  suffixIcon: Icon(Icons.calendar_month_rounded),
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.all(
                       Radius.circular(6),
