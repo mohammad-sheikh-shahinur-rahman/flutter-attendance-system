@@ -26,11 +26,11 @@ class professional extends StatelessWidget {
             Divider(),
             ListTile(
               title: Text(
-                "Full Name",
+                "Designation",
                 style: TextStyle(color: Colors.grey, fontSize: 15),
               ),
               subtitle: Text(
-                "Tarikul Abir",
+                "Software Engineer",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 20,
@@ -40,11 +40,11 @@ class professional extends StatelessWidget {
             Divider(),
             ListTile(
               title: Text(
-                "Full Name",
+                "Company Email Address",
                 style: TextStyle(color: Colors.grey, fontSize: 15),
               ),
               subtitle: Text(
-                "Tarikul Abir",
+                "abcde@gmail.com",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 20,
@@ -54,11 +54,11 @@ class professional extends StatelessWidget {
             Divider(),
             ListTile(
               title: Text(
-                "Full Name",
+                "Employee Type",
                 style: TextStyle(color: Colors.grey, fontSize: 15),
               ),
               subtitle: Text(
-                "Tarikul Abir",
+                "Permanent",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 20,
@@ -68,39 +68,11 @@ class professional extends StatelessWidget {
             Divider(),
             ListTile(
               title: Text(
-                "Full Name",
+                "Office Time",
                 style: TextStyle(color: Colors.grey, fontSize: 15),
               ),
               subtitle: Text(
-                "Tarikul Abir",
-                style: TextStyle(
-                  fontWeight: FontWeight.bold,
-                  fontSize: 20,
-                ),
-              ),
-            ),
-            Divider(),
-            ListTile(
-              title: Text(
-                "Full Name",
-                style: TextStyle(color: Colors.grey, fontSize: 15),
-              ),
-              subtitle: Text(
-                "Tarikul Abir",
-                style: TextStyle(
-                  fontWeight: FontWeight.bold,
-                  fontSize: 20,
-                ),
-              ),
-            ),
-            Divider(),
-            ListTile(
-              title: Text(
-                "Full Name",
-                style: TextStyle(color: Colors.grey, fontSize: 15),
-              ),
-              subtitle: Text(
-                "Tarikul Abir",
+                "9:00 am to 8.00 pm",
                 style: TextStyle(
                   fontWeight: FontWeight.bold,
                   fontSize: 20,
