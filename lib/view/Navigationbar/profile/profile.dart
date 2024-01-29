@@ -1,6 +1,6 @@
 import 'package:attendance/view/Navigationbar/profile/changepassword.dart';
 import 'package:attendance/view/Navigationbar/profile/editprofile.dart';
-import 'package:attendance/view/Navigationbar/profile/myprofile.dart';
+import 'package:attendance/view/Navigationbar/profile/myprofile/myprofile.dart';
 import 'package:attendance/view/login&registration/login.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
