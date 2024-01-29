@@ -1,3 +1,5 @@
+import 'package:attendance/view/Navigationbar/profile/changepassword.dart';
+import 'package:attendance/view/Navigationbar/profile/editprofile.dart';
 import 'package:attendance/view/Navigationbar/profile/myprofile.dart';
 import 'package:attendance/view/login&registration/login.dart';
 import 'package:flutter/cupertino.dart';
@@ -129,6 +131,23 @@ class profile extends StatelessWidget {
               ),
             ),
           ),
+          //
+          SizedBox(
+            height: 10,
+          ),
+          Container(
+            child: profilebutton(
+              name: "Edit Profile",
+              symble: CupertinoIcons.person,
+              myontap: () {
+                //Get.toNamed(RoutesName.usersmyorder);
+                Get.to(editprofile());
+              },
+            ),
+          ),
+          SizedBox(
+            height: 10,
+          ),
           SizedBox(
             height: 10,
           ),
@@ -151,7 +170,7 @@ class profile extends StatelessWidget {
               symble: CupertinoIcons.person,
               myontap: () {
                 //Get.toNamed(RoutesName.usersmyorder);
-                Get.to(myprofile());
+                Get.to(changepassword());
               },
             ),
           ),
