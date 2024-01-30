@@ -27,7 +27,7 @@ class login extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           //mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Spacer(),
+            //Spacer(),
             ListTile(
               title: Text(
                 "Welcome Back",
@@ -140,7 +140,7 @@ class login extends StatelessWidget {
             SizedBox(
               height: 20,
             ),
-            Spacer(),
+            //Spacer(),
             ElevatedButton(
               onPressed: () {},
               style: ElevatedButton.styleFrom(
